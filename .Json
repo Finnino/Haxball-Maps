@@ -1,27 +1,85 @@
 {
-  "name": "HN Futsal",
+  "name": "Futsal 3v3 Arcade",
   "width": 450,
   "height": 250,
   "spawnDistance": 170,
+
   "bg": {
-    "type": "grass",
+    "type": "none",
     "width": 450,
     "height": 250,
     "kickOffRadius": 70,
-    "cornerRadius": 0
+    "cornerRadius": 0,
+    "color": "4B1FA3"
   },
+
   "vertexes": [
     { "x": -450, "y": -250 },
     { "x": 450, "y": -250 },
     { "x": 450, "y": 250 },
-    { "x": -450, "y": 250 }
+    { "x": -450, "y": 250 },
+
+    { "x": 0, "y": -250 },
+    { "x": 0, "y": 250 },
+
+    { "x": -450, "y": -90 },
+    { "x": -450, "y": 90 },
+
+    { "x": 450, "y": -90 },
+    { "x": 450, "y": 90 },
+
+    { "x": -370, "y": -130 },
+    { "x": -370, "y": 130 },
+
+    { "x": 370, "y": -130 },
+    { "x": 370, "y": 130 }
   ],
+
   "segments": [
-    { "v0": 0, "v1": 1 },
-    { "v0": 1, "v1": 2 },
-    { "v0": 2, "v1": 3 },
-    { "v0": 3, "v1": 0 }
+    {
+      "v0": 0,
+      "v1": 1,
+      "color": "FFFFFF",
+      "bCoef": 0.5
+    },
+    {
+      "v0": 1,
+      "v1": 2,
+      "color": "FFFFFF",
+      "bCoef": 0.5
+    },
+    {
+      "v0": 2,
+      "v1": 3,
+      "color": "FFFFFF",
+      "bCoef": 0.5
+    },
+    {
+      "v0": 3,
+      "v1": 0,
+      "color": "FFFFFF",
+      "bCoef": 0.5
+    },
+
+    {
+      "v0": 4,
+      "v1": 5,
+      "color": "FFFFFF"
+    },
+
+    {
+      "v0": 10,
+      "v1": 11,
+      "color": "FFFFFF"
+    },
+
+    {
+      "v0": 12,
+      "v1": 13,
+      "color": "FFFFFF"
+    }
   ],
+
   "goals": [
     {
       "p0": { "x": -450, "y": -90 },
@@ -32,6 +90,38 @@
       "p0": { "x": 450, "y": -90 },
       "p1": { "x": 450, "y": 90 },
       "team": "blue"
+    }
+  ],
+
+  "planes": [
+    {
+      "normal": { "x": 0, "y": 1 },
+      "dist": -250,
+      "bCoef": 0.5
+    },
+    {
+      "normal": { "x": 0, "y": -1 },
+      "dist": -250,
+      "bCoef": 0.5
+    },
+    {
+      "normal": { "x": 1, "y": 0 },
+      "dist": -450,
+      "bCoef": 0.5
+    },
+    {
+      "normal": { "x": -1, "y": 0 },
+      "dist": -450,
+      "bCoef": 0.5
+    }
+  ],
+
+  "discs": [
+    {
+      "pos": { "x": 0, "y": 0 },
+      "radius": 4,
+      "color": "FFFFFF",
+      "invMass": 0
     }
   ]
 }
